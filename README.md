@@ -19,12 +19,12 @@ It does **not** post to Instagram. That is a deliberate choice: a person approve
 
 ```mermaid
 flowchart LR
-  A[RSS: Google News, query "properti"] --> B[Gemini: triage each headline]
-  B --> C[Text aggregator]
-  C --> D[Gemini: selector]
-  D --> E[Gemini: writer]
-  E --> F[Gemini: verifier]
-  F --> G[Google Sheets: draft for human review]
+  A["RSS: Google News, query properti"] --> B["Gemini: triage each headline"]
+  B --> C["Text aggregator"]
+  C --> D["Gemini: selector"]
+  D --> E["Gemini: writer"]
+  E --> F["Gemini: verifier"]
+  F --> G["Google Sheets: draft for human review"]
 ```
 
 
