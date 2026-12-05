@@ -1,4 +1,4 @@
-\# headline\_summarizer prompt
+# headline_summarizer prompt
 
 
 
@@ -8,7 +8,7 @@ Model: Gemini 3.5 Flash-Lite
 
 
 
-\## Prompt
+## Prompt
 
 You are a news analyst on Rumah123's social media team.
 
