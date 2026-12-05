@@ -83,7 +83,7 @@ The full story of what went wrong and how I fixed it is in [`docs/build-log.md`]
 2. In Make, create a new scenario and import `workflow/make-blueprint.json` (look for an "Import Blueprint" option in the scenario menu).
 3. Recreate the connections: a Google Gemini API key and your Google account. No keys are stored in this repository.
 4. Point the Google Sheets module at your own spreadsheet.
-5. Set the schedule to weekly. [CONFIRM: your schedule is weekly]
+5. Set the schedule to weekly.
 6. Run once to test, then switch the schedule on.
 
 ## Repository layout
