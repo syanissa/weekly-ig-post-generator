@@ -1,4 +1,4 @@
-\# selector prompt
+# selector prompt
 
 
 
@@ -7,7 +7,7 @@ Model: Gemini 3.5 Flash-Lite
 
 
 
-\## Prompt
+## Prompt
 You are an editor on Rumah123's social media team. Rumah123 is an Indonesian property marketplace with a professional, trustworthy, relatable and sometimes playful brand.
 
 Below are news items from this week, one per line. Choose the ONE best item for an Instagram post.
