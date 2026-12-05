@@ -19,7 +19,7 @@ It does **not** post to Instagram. That is a deliberate choice: a person approve
 
 ```mermaid
 flowchart LR
-  A["RSS: Google News, query properti"] --> B["Gemini: triage each headline"]
+  A["RSS: Google News, query properti"] --> B["Gemini: summarize each headline"]
   B --> C["Text aggregator"]
   C --> D["Gemini: selector"]
   D --> E["Gemini: writer"]
@@ -32,7 +32,6 @@ flowchart LR
 |---|---|---|
 | RSS | Make RSS module | Fetch recent headlines (one bundle per item) |
 | Summarize | Gemini | Label topic and trust flags, and list who/what/where/when only if stated in the headline |
-| Sleep | Make | Stay under the free-tier rate limit |
 | Text aggregator | Make | Merge all items into one list so later steps run once |
 | Selector | Gemini | Choose the best story by relevance, trust, topic and brand fit |
 | Writer | Gemini | Write a 5-slide carousel and a caption from the chosen story only |
