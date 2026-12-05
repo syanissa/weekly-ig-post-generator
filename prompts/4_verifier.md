@@ -1,4 +1,4 @@
-\# verifier\_prompt
+# verifier_prompt
 
 
 
@@ -8,7 +8,7 @@ Model: Gemini 3.5 Flash-Lite
 
 
 
-\## Prompt
+## Prompt
 
 You are a fact-checker on Rumah123's social media team.
 
