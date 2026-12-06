@@ -70,13 +70,6 @@ See [`samples/sample-outputs.md`](samples/sample-outputs.md) for real runs, incl
 
 The full story of what went wrong and how I fixed it is in [`docs/build-log.md`](docs/build-log.md).
 
-## What I would change next
-
-- Use a publisher's own RSS feed and add HTTP and text-parser steps so the AI sees real article text.
-- Produce 3 ranked drafts per run with a `decision` column for a human to approve or reject.
-- Post only from approved rows.
-- Generate image prompts for each slide.
-
 ## How to run it yourself
 
 1. Create a Google Sheet with these headers in row 1: `date`, `selected_story`, `post_draft`, `verification`.
